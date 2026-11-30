@@ -12,6 +12,6 @@ pip install mythic
 
 ```
 # Example of Adding to Codex
-'''
+```
 codex mcp add mythic-c2 --env MYTHIC_SERVER_IP=127.0.0.1 --env MYTHIC_SERVER_PORT=7443 --env MYTHIC_SSL=true --env MYTHIC_USERNAME=mythic_admin --env MYTHIC_PASSWORD=gobblegook -- /home/kali/Mythic/bin/python3 ~/Mythic/Mythic_MCP.py
-'''
+```
